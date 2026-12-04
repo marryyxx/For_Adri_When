@@ -104,13 +104,16 @@ const letters = [
  {reason:"you need a little love",icon:"🌷",color:"#f5e8d9",paper:"#fffaf4",accent:"#b58b69",body:"Here is a small pocket-sized dose of affection, delivered directly to your screen. I hope you feel appreciated today, and I hope you know that you deserve gentleness, good things and people who make you feel comfortable being yourself.\n\nPlease accept this imaginary bouquet(and virtual hug🫂) and this reminder to do something nice for yourself. No special occasion required.",quote:"Let good things find you, and let yourself enjoy them."},
  {reason:"it's our anniversary",icon:"✨",color:"#f3e8c9",paper:"#fffdf5",accent:"#ad9254",body:"Happy anniversary, Adri. ♡\n\nI wanted to make you something you could come back to whenever you felt like it, not just something you open once and put away. So here are thirteen little letters, for different days and different moods.\n\nI hope they make you smile, help a little when you need it, or simply remind you that I think you're pretty wonderful. Thank you for being part of my days and for all the little moments we've shared. Here's to making many more of them, in our own way.\n\nHappy 5th-month anniversary.",quote:"The best things are made one little moment at a time."}
 ];
-function showScreen(id){
- document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
- document.getElementById(id).classList.add("active");
+function showScreen(id) {
+    document.querySelectorAll(".screen").forEach(screen => {
+        screen.classList.remove("active");
+    });
 
- // Immediately reset the page position
- window.scrollTo(0, 0);
- }
+    document.getElementById(id).classList.add("active");
+
+    document.body.scrollTop = 0;
+    document.documentElement.scrollTop = 0;
+    window.scrollTo(0, 0);}
 function showWall(){showScreen("wall");}
 function openLetter(index){
  const item=letters[index];
