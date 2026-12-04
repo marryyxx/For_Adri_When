@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eee8ff">
+<title>For Adri ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#554d68;--muted:#8b829d;--paper:#fffdfb;--lav:#eee8ff;--line:#e8e0f1}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"DM Sans",sans-serif;background:radial-gradient(circle at 15% 15%,#fff8fd 0,transparent 30%),radial-gradient(circle at 85% 20%,#e5eaff 0,transparent 32%),linear-gradient(135deg,#f8f0ff,#eef1ff 55%,#fff4f5);overflow-x:hidden}
+body:before{content:"✦  ·      ✧        ·       ✦       ·     ✧";position:fixed;inset:5% 0 auto;text-align:center;color:#c5b7df;letter-spacing:2rem;font-size:1.1rem;pointer-events:none;opacity:.7}
+.screen{display:none;min-height:100vh;padding:34px 18px 48px;position:relative}
+.screen.active{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.home{display:flex;align-items:center;justify-content:center;text-align:center}
+.home-inner{max-width:560px;width:100%}
+.eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#9789ad}
+.home h1{font-family:"Caveat",cursive;font-size:clamp(3.2rem,10vw,6rem);font-weight:600;margin:12px 0 2px;color:#77678f}
+.home p{color:#8e849e;font-size:.95rem}
+.envelope-button{border:0;background:transparent;cursor:pointer;margin:28px auto 10px;display:block;padding:0;transition:transform .25s}
+.envelope-button:hover{transform:translateY(-7px) rotate(-1deg)}
+.big-envelope{width:min(78vw,360px);aspect-ratio:1.35;position:relative;display:grid;place-items:center;filter:drop-shadow(0 18px 20px #8274a329)}
+.env-back{position:absolute;inset:0;background:#d9cbed;border-radius:14px}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f9e9f1,#e8ddf6);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:14px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(135deg,#f4dce9,#e4d7f4);clip-path:polygon(0 0,100% 0,50% 62%)}
+.envelope-label{z-index:2;position:relative;margin-top:42px;font-family:"Caveat",cursive;font-size:clamp(2rem,7vw,3rem);color:#756487;text-shadow:0 1px #fff}
+.seal{position:absolute;z-index:3;left:50%;top:54%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#c78fae;color:white;display:grid;place-items:center;font-size:1.2rem;box-shadow:0 3px 8px #6d526533}
+.hint{font-size:.8rem!important;letter-spacing:.04em}
+header{text-align:center;max-width:780px;margin:12px auto 30px}
+header h2{font-family:"Caveat",cursive;font-size:clamp(3rem,8vw,4.6rem);font-weight:600;margin:0;color:#78688e}
+header p{margin:2px 0;color:var(--muted);font-size:.9rem}
+.wall{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:18px}
+.letter-card{border:1px solid #ffffffb8;border-radius:13px;padding:0;background:var(--card);min-height:150px;cursor:pointer;box-shadow:0 8px 20px #76658b12;transition:transform .2s,box-shadow .2s;color:#5e566d;position:relative;overflow:hidden}
+.letter-card:hover{transform:translateY(-5px) rotate(-1deg);box-shadow:0 14px 25px #76658b22}
+.letter-card:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#ffffff70,transparent 60%);pointer-events:none}
+.card-number{position:absolute;top:11px;left:13px;font-size:.67rem;letter-spacing:.12em;opacity:.62}
+.card-icon{font-size:2rem;display:block;margin:23px 0 8px}
+.card-reason{font-family:"Caveat",cursive;font-size:1.45rem;line-height:1.05;display:block;padding:0 10px 18px}
+.letter-wrap{max-width:760px;margin:0 auto}
+.letter-top{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:760px;margin:0 auto 15px;color:#958ba4;font-size:.8rem}
+.back-link{border:0;background:#ffffffa8;color:#766a88;padding:9px 14px;border-radius:30px;cursor:pointer;font:inherit;box-shadow:0 3px 12px #76658b10}
+.back-link:hover{background:#fff}
+.letter-paper{background:var(--letter-paper,#fffdfb);border:1px solid #ffffffd9;border-radius:18px;padding:clamp(24px,6vw,54px);box-shadow:0 16px 45px #6f608b1c;position:relative;overflow:hidden}
+.letter-paper:after{content:"";position:absolute;inset:14px;border:1px dashed #9a8aa52b;border-radius:11px;pointer-events:none}
+.letter-title{font-family:"Caveat",cursive;font-size:clamp(2.4rem,7vw,3.8rem);font-weight:600;text-align:center;margin:0 0 22px;color:var(--letter-accent,#947aab)}
+.letter-body{font-family:"Caveat",cursive;font-size:clamp(1.35rem,4vw,1.75rem);line-height:1.55;color:#5d5666;white-space:pre-line;position:relative;z-index:1}
+.cat-area{display:flex;justify-content:center;align-items:center;gap:12px;margin:34px auto 4px;position:relative;z-index:1;flex-wrap:wrap}
+.cat{font-size:4.7rem;filter:drop-shadow(0 5px 3px #8a779322);line-height:1}
+.bubble{position:relative;max-width:300px;background:#fff;border:1px solid #eee5f2;border-radius:18px;padding:13px 17px;color:#786c86;font-family:"Caveat",cursive;font-size:1.35rem;text-align:center;box-shadow:0 5px 15px #8a779218}
+.bubble:before{content:"";position:absolute;left:-8px;top:50%;width:14px;height:14px;background:#fff;border-left:1px solid #eee5f2;border-bottom:1px solid #eee5f2;transform:translateY(-50%) rotate(45deg)}
+.bottom-actions{text-align:center;margin:22px auto 0}
+.wall-button{border:0;border-radius:30px;padding:12px 22px;background:#8f7da8;color:white;font:500 .9rem "DM Sans",sans-serif;cursor:pointer;box-shadow:0 7px 16px #7e6a982e;transition:transform .2s}
+.wall-button:hover{transform:translateY(-2px)}
+.footer-note{text-align:center;margin-top:24px;color:#a49aaf;font-size:.75rem}
+@media(max-width:480px){.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.letter-card{min-height:137px}.screen{padding:25px 14px 38px}.cat-area{gap:4px}.bubble:before{display:none}}
+button:focus-visible{outline:3px solid #a68fc7;outline-offset:3px}
+</style>
+</head>
+<body>
+<section id="home" class="screen home active">
+ <div class="home-inner">
+  <div class="eyebrow">a little collection, made for you</div>
+  <h1>For Adri ♡</h1>
+  <p>Thirteen little letters for thirteen little reasons to smile.</p>
+  <button class="envelope-button" onclick="showWall()" aria-label="Open the letter">
+   <div class="big-envelope"><div class="env-back"></div><div class="env-front"></div><div class="env-flap"></div><div class="envelope-label">For Adri</div><div class="seal">♡</div></div>
+  </button>
+  <p class="hint">click the letter to open</p>
+ </div>
+</section>
+<section id="wall" class="screen">
+ <header><div class="eyebrow">a small reminder, whenever you need one</div><h2>open when...</h2><p>Pick whichever letter feels right today ♡</p></header>
+ <main id="letterWall" class="wall"></main>
+ <div class="footer-note">made with a little love & lots of thought ♡</div>
+</section>
+<section id="letter" class="screen">
+ <div class="letter-wrap">
+  <div class="letter-top"><button class="back-link" onclick="showWall()">← all letters</button><span id="counter">01 / 13</span></div>
+  <article class="letter-paper" id="paper">
+   <h2 class="letter-title" id="letterTitle"></h2>
+   <div class="letter-body" id="letterBody"></div>
+   <div class="cat-area"><div class="cat" aria-label="cat holding flowers">🐈</div><div class="bubble" id="quote"></div></div>
+  </article>
+  <div class="bottom-actions"><button class="wall-button" onclick="showWall()">Back to all letters ♡</button></div>
+ </div>
+</section>
+<script>
+const letters = [
+ {reason:"you miss me",icon:"💌",color:"#f8e2ec",paper:"#fff8fb",accent:"#bd829e",body:"Hallo sef. If you're reading this, I hope you know that you're missed right back 🫰. I hope something today has made you smile, even if it was something tiny or completely stupid(like you💜).\n\nConsider this a little reminder that there's someone out here thinking of you(eu ofc) and hoping your day is going okay. Sending you a very virtual hug 🫂.",quote:"Even when the sky feels far away, the same stars are still up there."},
+ {reason:"you've had a bad day",icon:"🌧️",color:"#dcecf7",paper:"#f7fbff",accent:"#7199b5",body:"Some days are just not it. And that's okay🫶. You don't have to turn every bad day into a lesson or find a silver lining immediately. Sometimes a day can simply be just sad💤.\n\nTake a breath, get comfy, have something nice if you can(+mancare 🔪), and give yourself a little time🫂. Tomorrow gets its own fresh start. I hope the rest of today is gentler with you. 🍀",quote:"A cloudy day doesn't mean the sun has disappeared."},
+ {reason:"you feel overwhelmed",icon:"🪻",color:"#e8e0f7",paper:"#fbf9ff",accent:"#9680b7",body:"Pause for a second. You don't have to figure everything out all at once, and you definitely don't have to do everything perfectly.🫂\n\nPick one small thing. Just one. The rest can wait its turn. You're allowed to take breaks, change your pace and ask for help(im here for you🫶). One step is still progress, even if it feels tiny.",quote:"You only need to take the next small step, not the whole staircase."},
+ {reason:"you can't sleep",icon:"🌙",color:"#dfe3f7",paper:"#f8f8ff",accent:"#7b83b2",body:"Hallo sef, ita your bedtime...why are you still up? I hope your mind gives you a break soon🫂. There's nothing you need to solve at this exact moment, so try to let the day be done for now.\n\nGet cosy, relax your shoulders, and let yourself rest. The unfinished things will still be there tomorrow, and you can deal with them then. For now, just take it easy. Noapte buna sef 💜",quote:"Rest is not wasted time. Even the moon has phases."},
+ {reason:"you need reassurance",icon:"💗",color:"#f5dfe9",paper:"#fff9fc",accent:"#bd7899",body:"Just in case you need to hear it: you don't have to earn kindness by having everything together. You can have messy days, quiet days, unsure days and still deserve all the good things🫂.\n\nYou are allowed to be exactly where you are while you figure things out. I hope you remember to be as patient with yourself as you are with the people you care about.",quote:"You are a work in progress, not a problem to solve."},
+ {reason:"you doubt yourself",icon:"🌼",color:"#f7edc9",paper:"#fffdf3",accent:"#b49a4d",body:"tiny reminder from this letter: give yourself a bit more credit🔪. You have made it through every confusing beginning and every thing you once thought you couldn't do(and im very proud of you🫂).\n\nYou don't need to be the most confident person in the room to try. You can be nervous and still be capable. You can be unsure and still make a good choice. I hope you give yourself a chance.",quote:"You can do difficult things while feeling a little unsure."},
+ {reason:"you need to smile",icon:"🍑",color:"#f8e3d8",paper:"#fffaf6",accent:"#c58c72",body:"This is your official reminder to unclench your jaw, take a little break and find one thing that makes you laugh. It can be a silly video, a ridiculous meme, a weird-looking pigeon... absolutely anything.\n\nNo big life lesson here. Just hoping this letter managed to make your day at least 2% better. If not, please imagine me making the most unserious face possible.😝",quote:"A little bit of silliness is good for the soul."},
+ {reason:"you're angry at me",icon:"❤️‍🩹",color:"#f1d8d9",paper:"#fff9f8",accent:"#b77a80",body:"If you're opening this because we're not seeing eye to eye, I hope we can give each other a little room to breathe and then talk when we're ready.\n\nIt's okay to be upset, and it's okay if we need a moment to understand each other. I'd rather we try to listen than assume what the other person means. We don't have to get everything right immediately. A calm conversation can go a long way. Eu te iubesc either way 💜",quote:"Understanding starts when we make room to listen."},
+ {reason:"you feel lonely",icon:"☁️",color:"#e9e1f4",paper:"#fcfaff",accent:"#9b86b5",body:"Feeling lonely can happen even when there are people around, and it can be a strange feeling to explain. You don't need to pretend you're fine just because you can't quite put it into words.\n\nMaybe do one small thing that makes your space feel a little warmer: put on a familiar song or a drama you like, sit somewhere cosy or eat a snack youre currently obsessed with. And remember that you matter, even on the days when things feel a bit quiet.",quote:"Quiet moments don't make you any less important."},
+ {reason:"you need motivation",icon:"🌱",color:"#dceee2",paper:"#f8fff9",accent:"#719b7c",body:"Okok, little pep talk. You don't need to feel motivated every second to make progress. Sometimes you just start, even if it's for five minutes, and let that be enough for now.\n\nDon't compare your behind-the-scenes to somebody else's highlight reel. Do things at your own pace, celebrate the small wins and remember that taking a break doesn't cancel out your effort. You've got this, eu te sustin 💪",quote:"Small steps still move you forward."},
+ {reason:"you want to remember us",icon:"📸",color:"#f3dfe7",paper:"#fff9fb",accent:"#b9829a",body:"little pause to appreciate the fact that we have our own collection of moments: conversations, jokes, random little updates and days that become memories without us even noticing.\n\nI hope we keep collecting them. Not every moment has to be a big occasion to matter. Sometimes the ordinary ones are the ones that stay with us. Here's to more little memories and more reasons to look back and smile i love youuu💜",quote:"The little moments are often the ones that become the big memories."},
+ {reason:"you need a little love",icon:"🌷",color:"#f5e8d9",paper:"#fffaf4",accent:"#b58b69",body:"Here is a small pocket-sized dose of affection, delivered directly to your screen. I hope you feel appreciated today, and I hope you know that you deserve gentleness, good things and people who make you feel comfortable being yourself.\n\nPlease accept this imaginary bouquet(and virtual hug🫂) and this reminder to do something nice for yourself. No special occasion required.",quote:"Let good things find you, and let yourself enjoy them."},
+ {reason:"it's our anniversary",icon:"✨",color:"#f3e8c9",paper:"#fffdf5",accent:"#ad9254",body:"Happy anniversary, Adri. ♡\n\nI wanted to make you something you could come back to whenever you felt like it, not just something you open once and put away. So here are thirteen little letters, for different days and different moods.\n\nI hope they make you smile, help a little when you need it, or simply remind you that I think you're pretty wonderful. Thank you for being part of my days and for all the little moments we've shared. Here's to making many more of them, in our own way.\n\nHappy 5th-month anniversary.",quote:"The best things are made one little moment at a time."}
+];
+function showScreen(id){document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));document.getElementById(id).classList.add("active");window.scrollTo({top:0,behavior:"smooth"});}
+function showWall(){showScreen("wall");}
+function openLetter(index){
+ const item=letters[index];
+ document.getElementById("letterTitle").textContent="Open when "+item.reason+"...";
+ document.getElementById("letterBody").textContent=item.body.replace(/\\n/g,"\n");
+ document.getElementById("quote").textContent="“"+item.quote+"”";
+ document.getElementById("counter").textContent=String(index+1).padStart(2,"0")+" / 13";
+ const paper=document.getElementById("paper");
+ paper.style.setProperty("--letter-paper",item.paper);
+ paper.style.setProperty("--letter-accent",item.accent);
+ showScreen("letter");
+}
+const wall=document.getElementById("letterWall");
+letters.forEach((item,index)=>{
+ const button=document.createElement("button");
+ button.className="letter-card";
+ button.style.setProperty("--card",item.color);
+ button.innerHTML=`<span class="card-number">${String(index+1).padStart(2,"0")} / 13</span><span class="card-icon">${item.icon}</span><span class="card-reason">${item.reason}</span>`;
+ button.addEventListener("click",()=>openLetter(index));
+ wall.appendChild(button);
+});
+</script>
+</body>
+  </html>
